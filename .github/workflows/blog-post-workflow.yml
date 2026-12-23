@@ -9,6 +9,9 @@ concurrency:
   group: profile-readme
   cancel-in-progress: false
 
+permissions:
+  contents: write
+
 jobs:
   update-readme-with-blog:
     name: Update this repo's README with latest blog posts
@@ -20,9 +23,22 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://pixelrobots.co.uk/feed/"
-          commit_message: "Updated README with the latest blog posts"
-          date_format: "mmm d, yyyy"
           custom_tags: "postImage/featured_image/"
           disable_html_encoding: true
           max_post_count: 5
-          template: '<table><tr><td width="240"><a href="$url"><img width="220" src="$postImage" alt="Article thumbnail"></a></td><td><strong><a href="$url">$title</a></strong><br><sub>$date</sub></td></tr></table>$newline'
+          output_only: true
+      - name: Test and render featured articles
+        run: |
+          node --test scripts/render-blog-posts.test.mjs
+          node scripts/render-blog-posts.mjs /tmp/blog_post_workflow_output.json README.md
+      - name: Commit updated articles
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Blog posts are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Updated README with the latest blog posts"
+          git push
