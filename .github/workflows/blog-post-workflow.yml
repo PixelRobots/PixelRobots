@@ -25,15 +25,21 @@ jobs:
           feed_list: "https://pixelrobots.co.uk/feed/"
           custom_tags: "postImage/featured_image/"
           disable_html_encoding: true
-          max_post_count: 5
+          max_post_count: 6
           output_only: true
+      - name: Install card renderer dependencies
+        run: |
+          if ! command -v magick >/dev/null && ! command -v convert >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends imagemagick fonts-dejavu-core
+          fi
       - name: Test and render featured articles
         run: |
           node --test scripts/render-blog-posts.test.mjs
           node scripts/render-blog-posts.mjs /tmp/blog_post_workflow_output.json README.md
       - name: Commit updated articles
         run: |
-          git add README.md
+          git add README.md images/blog
           if git diff --cached --quiet; then
             echo "Blog posts are already up to date."
             exit 0
