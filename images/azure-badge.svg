@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" viewBox="0 0 82 28" role="img" aria-labelledby="title">
+  <title id="title">Microsoft Azure</title>
+  <rect width="82" height="28" fill="#241337"/>
+  <!-- Azure mark geometry from Devicon (devicons/devicon), recoloured for Pixel Robots. -->
+  <g transform="translate(9 7) scale(.109375)">
+    <path d="M46.09.002h40.685L44.541 125.137a6.485 6.485 0 01-6.146 4.413H6.733a6.482 6.482 0 01-5.262-2.699 6.474 6.474 0 01-.876-5.848L39.944 4.414A6.488 6.488 0 0146.09 0z" fill="#D4B800" transform="translate(.587 4.468) scale(.91904)"/>
+    <path d="M97.28 81.607H37.987a2.743 2.743 0 00-1.874 4.751l38.1 35.562a5.991 5.991 0 004.087 1.61h33.574z" fill="#E1C900"/>
+    <path d="M98.055 4.408A6.476 6.476 0 0091.917.002H46.575a6.478 6.478 0 016.137 4.406l39.35 116.594a6.476 6.476 0 01-6.137 8.55h45.344a6.48 6.48 0 006.136-8.55z" fill="#FFEA00" transform="translate(.587 4.468) scale(.91904)"/>
+  </g>
+  <text x="31" y="18" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">AZURE</text>
+</svg>

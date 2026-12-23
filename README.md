@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://pixelrobots.co.uk"><img src="https://img.shields.io/badge/Blog-FFEA00?style=for-the-badge&logo=wordpress&logoColor=241337" alt="Blog"></a>
-  <a href="https://www.linkedin.com/in/richard-hooper-pixelrobots/"><img src="https://img.shields.io/badge/LinkedIn-241337?style=for-the-badge&logo=linkedin&logoColor=FFEA00" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/richard-hooper-pixelrobots/"><img src="images/linkedin-badge.svg" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/c/pixelrobots"><img src="https://img.shields.io/badge/YouTube-241337?style=for-the-badge&logo=youtube&logoColor=FFEA00" alt="YouTube"></a>
   <a href="https://twitter.com/pixel_robots"><img src="https://img.shields.io/badge/X-241337?style=for-the-badge&logo=x&logoColor=FFEA00" alt="X"></a>
   <a href="https://github.com/PixelRobots?tab=repositories"><img src="https://img.shields.io/badge/GitHub-241337?style=for-the-badge&logo=github&logoColor=FFEA00" alt="GitHub"></a>
@@ -91,7 +91,7 @@ I believe technology is better when we learn together. If you have an idea, foun
 ## ⚙️ My technical playground
 
 <p>
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-241337?style=for-the-badge&logoColor=FFEA00">
+  <img alt="Azure" src="images/azure-badge.svg">
   <img alt="AKS" src="https://img.shields.io/badge/AKS-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
   <img alt="GitOps" src="https://img.shields.io/badge/GitOps-241337?style=for-the-badge&logo=git&logoColor=FFEA00">
