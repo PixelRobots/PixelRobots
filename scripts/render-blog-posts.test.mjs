@@ -20,7 +20,7 @@ test('six latest blog cards with metadata and no table borders', () => {
   const html = renderBlogPosts(posts);
   assert.equal((html.match(/<img /g) ?? []).length, 6);
   assert.match(html, /images\/blog\/post-6\.webp/);
-  assert.match(html, /width="250"/);
+  assert.match(html, /width="262"/);
   assert.match(html, /a=1&amp;b=2/);
   assert.doesNotMatch(html, /<table|<td/);
 });
@@ -37,6 +37,7 @@ test('card uses the supplied thumbnail, headline, metadata and a literal text fa
   const [p] = normalizePosts([post(2, { title: '@100% ready' })]);
   const args = cardArgs(p, '/tmp/thumb.jpg');
   assert.ok(args.includes('/tmp/thumb.jpg'));
+  assert.ok(args.includes('12x14'));
   assert.ok(args.includes('Dec 2, 2026 · 6 min read'));
   assert.ok(args.some(v => v.includes('100%% ready') && v.startsWith('\\@')));
   assert.ok(cardArgs(p).includes('Pixel Robots'));

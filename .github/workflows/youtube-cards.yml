@@ -3,11 +3,18 @@ on:
   schedule:
     - cron: '20 0,12 * * *'
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/youtube-cards.yml'
 
 # Both profile workflows write README.md. Don't run them in parallel.
 concurrency:
   group: profile-readme
   cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   deploy:

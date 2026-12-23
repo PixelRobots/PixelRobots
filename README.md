@@ -25,32 +25,14 @@ Whether it's a new AKS feature, a tricky troubleshooting problem, or a tool that
 
 Tools and resources I've been building for the cloud-native community.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/KubeDeckio/KubeBuddy"><img src="images/projects/kubebuddy.webp" alt="KubeBuddy — Kubernetes and AKS health checks" width="400"></a>
-  <p>Scan cluster health, workloads, networking and security without installing anything into the cluster.</p>
-  <p><a href="https://github.com/KubeDeckio/KubeBuddy"><strong>GitHub →</strong></a> · <a href="https://kubebuddy.kubedeck.io"><strong>Documentation →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/PixelRobots/azure-aks-tracker"><img src="images/projects/tracker.webp" alt="Azure Container Services Tracker — Docs, releases and retirements" width="400"></a>
-  <p>Keep up with meaningful Microsoft Learn changes, releases and retirements across Azure container services.</p>
-  <p><a href="https://github.com/PixelRobots/azure-aks-tracker"><strong>GitHub →</strong></a> · <a href="https://pixelrobots.co.uk/aks-docs-tracker/"><strong>Live tracker →</strong></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/PixelRobots/headlamp-theme-builder"><img src="images/projects/headlamp.webp" alt="Headlamp Theme Builder — Design your Kubernetes UI" width="400"></a>
-  <p>Design light and dark themes for Headlamp and export an installable Kubernetes UI plugin.</p>
-  <p><a href="https://github.com/PixelRobots/headlamp-theme-builder"><strong>GitHub →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><img src="images/projects/canvas.webp" alt="AKS Troubleshooting Canvas — Evidence-first investigations" width="400"></a>
-  <p>An experimental Kubernetes troubleshooting workspace for Copilot sessions in VS Code.</p>
-  <p><a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><strong>GitHub →</strong></a></p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/KubeDeckio/KubeBuddy"><img src="images/projects/cards/kubebuddy.webp" width="387" alt="KubeBuddy — Kubernetes and AKS health checks. Inspect cluster health, workloads, networking and security without an in-cluster installation."></a>
+  <a href="https://github.com/PixelRobots/azure-aks-tracker"><img src="images/projects/cards/tracker.webp" width="387" alt="Azure Container Services Tracker — Track meaningful Microsoft Learn updates, releases and retirements across Azure container services."></a>
+  <a href="https://github.com/PixelRobots/headlamp-theme-builder"><img src="images/projects/cards/headlamp.webp" width="387" alt="Headlamp Theme Builder — Design light and dark themes for Headlamp and export an installable plugin."></a>
+  <a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><img src="images/projects/cards/canvas.webp" width="387" alt="AKS Troubleshooting Canvas — An experimental evidence-first Kubernetes troubleshooting workspace for Copilot sessions in VS Code."></a>
+</p>
+
+[KubeBuddy documentation](https://kubebuddy.kubedeck.io) · [Live Azure Container Services Tracker](https://pixelrobots.co.uk/aks-docs-tracker/)
 
 More hands-on resources: [AKS Bicep examples](https://github.com/PixelRobots/AKS-Bicep) · [Azure scripts](https://github.com/PixelRobots/Azure-Scripts) · [All repositories](https://github.com/PixelRobots?tab=repositories)
 
@@ -60,12 +42,12 @@ Practical walkthroughs, AKS discoveries and lessons learned from working with Az
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-  <a href="https://pixelrobots.co.uk/2026/12/aks-managed-default-domain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-managed-default-domain"><img src="images/blog/post-1.webp" width="250" alt="Free HTTPS for Your AKS Apps with the Managed Default Domain Preview — Dec 18, 2026 · 6 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/remove-aks-gateway-server-header/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=remove-aks-gateway-server-header"><img src="images/blog/post-2.webp" width="250" alt="Remove the Server Header from an AKS Gateway API Gateway — Dec 8, 2026 · 7 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/aks-node-auto-repair-actions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-node-auto-repair-actions"><img src="images/blog/post-3.webp" width="250" alt="Configure AKS Node Auto-Repair Actions in Preview — Dec 3, 2026 · 5 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/private-link-for-aks-extensions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=private-link-for-aks-extensions"><img src="images/blog/post-4.webp" width="250" alt="Testing Private Link for AKS Extensions with Flux — Dec 1, 2026 · 9 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/11/azure-firewall-for-containers-aks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=azure-firewall-for-containers-aks"><img src="images/blog/post-5.webp" width="250" alt="Azure Firewall for Containers Preview on AKS — Nov 23, 2026 · 10 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/11/kubecon-na-2026-aks-preday/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kubecon-na-2026-aks-preday"><img src="images/blog/post-6.webp" width="250" alt="Azure Day with Kubernetes at KubeCon NA 2026: My AKS Highlights — Nov 11, 2026 · 11 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/aks-managed-default-domain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-managed-default-domain"><img src="images/blog/post-1.webp" width="262" alt="Free HTTPS for Your AKS Apps with the Managed Default Domain Preview — Dec 18, 2026 · 6 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/remove-aks-gateway-server-header/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=remove-aks-gateway-server-header"><img src="images/blog/post-2.webp" width="262" alt="Remove the Server Header from an AKS Gateway API Gateway — Dec 8, 2026 · 7 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/aks-node-auto-repair-actions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-node-auto-repair-actions"><img src="images/blog/post-3.webp" width="262" alt="Configure AKS Node Auto-Repair Actions in Preview — Dec 3, 2026 · 5 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/private-link-for-aks-extensions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=private-link-for-aks-extensions"><img src="images/blog/post-4.webp" width="262" alt="Testing Private Link for AKS Extensions with Flux — Dec 1, 2026 · 9 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/11/azure-firewall-for-containers-aks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=azure-firewall-for-containers-aks"><img src="images/blog/post-5.webp" width="262" alt="Azure Firewall for Containers Preview on AKS — Nov 23, 2026 · 10 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/11/kubecon-na-2026-aks-preday/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kubecon-na-2026-aks-preday"><img src="images/blog/post-6.webp" width="262" alt="Azure Day with Kubernetes at KubeCon NA 2026: My AKS Highlights — Nov 11, 2026 · 11 min read"></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
