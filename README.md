@@ -56,11 +56,11 @@ An experimental, evidence-first Kubernetes troubleshooting workspace for Copilot
 </td>
 <td width="50%" valign="top">
 
-### 📚 [Azure Study Guides](https://github.com/PixelRobots/Azure-Study-Guides)
+### 🔧 [KubeBuddy](https://github.com/KubeDeckio/KubeBuddy)
 
-Learning resources for Microsoft Azure role-based certification exams.
+Scan Kubernetes and AKS cluster health, workloads, networking and security without installing anything into the cluster.
 
-[Explore the guides →](https://github.com/PixelRobots/Azure-Study-Guides)
+[Explore KubeBuddy →](https://kubebuddy.kubedeck.io)
 
 </td>
 </tr>
@@ -109,7 +109,6 @@ Hands-on demos, AKS tips and cloud-native walkthroughs.
 - **[Microsoft Azure MVP](https://mvp.microsoft.com/en-us/PublicProfile/5003450)** — first awarded in August 2019.
 - **[Azure Cloud Native User Group](https://azurecloudnative.io/)** — co-founder.
 - **[CloudFamily.info](https://cloudfamily.info/)** — co-creator.
-- **[Azure Study Guides](https://github.com/PixelRobots/Azure-Study-Guides)** — creator.
 - **[Global Azure Bootcamp UK & Ireland](https://www.youtube.com/channel/UC6SpVz6lkAbOjAlvMxL8TmA)** — co-organiser in 2020.
 
 I believe technology is better when we learn together. If you have an idea, found a bug, or want to collaborate, feel free to open an issue, start a discussion, or get in touch.
