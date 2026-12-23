@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '0 0,12 * * *'
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/blog-post-workflow.yml'
+      - 'scripts/render-blog-posts.mjs'
+      - 'scripts/render-blog-posts.test.mjs'
 
 # Both profile workflows write README.md. Don't run them in parallel.
 concurrency:

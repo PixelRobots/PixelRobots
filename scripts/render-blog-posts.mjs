@@ -9,7 +9,7 @@ const run = promisify(execFile);
 const START = '<!-- BLOG-POST-LIST:START -->';
 const END = '<!-- BLOG-POST-LIST:END -->';
 const CARD_DIR = 'images/blog';
-const CARD_WIDTH = 250;
+const CARD_WIDTH = 262; // 250px artwork plus 6px transparent gutter on each side.
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
@@ -64,7 +64,7 @@ function textWidth(text) {
       /\s/.test(char) ? 4.5 : /[A-Z]/.test(char) ? 10 : 8), 0);
 }
 
-export function wrapTitle(title, width = 224) {
+export function wrapTitle(title, width = 218) {
   const words = title.trim().split(/\s+/).filter(Boolean);
   const lines = [];
   let line = '';
@@ -113,11 +113,12 @@ export function cardArgs(post, photo = null) {
       '-fill', '#FFEA00', '-annotate', '+130+125', 'Pixel Robots');
   }
   args.push('-gravity', 'northwest', '-font', 'DejaVu-Sans-Bold',
-    '-pointsize', '26', '-fill', '#FFEA00');
+    '-pointsize', '25', '-fill', '#FFEA00');
   wrapTitle(post.title).forEach((line, i) => args.push(
     '-annotate', '+24+' + (296 + i * 32), annotationText(line)));
   args.push('-font', 'DejaVu-Sans', '-pointsize', '21', '-fill', '#E4DDEE',
     '-annotate', '+24+414', annotationText(post.meta),
+    '-bordercolor', 'none', '-border', '12x14',
     '-strip', '-quality', '87', 'webp:-');
   return args;
 }
