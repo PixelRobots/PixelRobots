@@ -1,9 +1,13 @@
 name: GitHub Readme YouTube Cards
 on:
   schedule:
-    # Runs every hour, on the hour
-    - cron: "00 00,12 * * *"
+    - cron: '20 0,12 * * *'
   workflow_dispatch:
+
+# Both profile workflows write README.md. Don't run them in parallel.
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -13,3 +17,10 @@ jobs:
         with:
           channel_id: UCs6gF5L-7iaoHlTDYpAlgsQ
           comment_tag_name: YOUTUBE-CARDS
+          max_videos: 3
+          card_width: 250
+          border_radius: 8
+          background_color: "#241337"
+          title_color: "#FFEA00"
+          stats_color: "#E4DDEE"
+          max_title_lines: 2
