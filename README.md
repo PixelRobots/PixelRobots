@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pixelrobots.co.uk"><img src="https://img.shields.io/badge/Blog-241337?style=for-the-badge&logo=wordpress&logoColor=FFEA00" alt="Blog"></a>
+  <a href="https://pixelrobots.co.uk"><img src="https://img.shields.io/badge/Blog-FFEA00?style=for-the-badge&logo=wordpress&logoColor=241337" alt="Blog"></a>
   <a href="https://www.linkedin.com/in/richard-hooper-pixelrobots/"><img src="https://img.shields.io/badge/LinkedIn-241337?style=for-the-badge&logo=linkedin&logoColor=FFEA00" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/c/pixelrobots"><img src="https://img.shields.io/badge/YouTube-241337?style=for-the-badge&logo=youtube&logoColor=FFEA00" alt="YouTube"></a>
   <a href="https://twitter.com/pixel_robots"><img src="https://img.shields.io/badge/X-241337?style=for-the-badge&logo=x&logoColor=FFEA00" alt="X"></a>
@@ -21,63 +21,38 @@ Whether it's a new AKS feature, a tricky troubleshooting problem, or a tool that
 
 **Always learning. Always sharing.**
 
-## 🛠️ Things I'm building
+## 🚀 Featured projects
+
+Tools and resources I've been building for the cloud-native community.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🔎 [Azure Container Services Tracker](https://github.com/PixelRobots/azure-aks-tracker)
-
-Stay on top of meaningful Microsoft Learn updates, releases and retirements across AKS and related Azure container services.
-
-[Live tracker →](https://pixelrobots.co.uk/aks-docs-tracker/)
-
+  <a href="https://github.com/KubeDeckio/KubeBuddy"><img src="images/projects/kubebuddy.webp" alt="KubeBuddy — Kubernetes and AKS health checks" width="400"></a>
+  <p>Scan cluster health, workloads, networking and security without installing anything into the cluster.</p>
+  <p><a href="https://github.com/KubeDeckio/KubeBuddy"><strong>GitHub →</strong></a> · <a href="https://kubebuddy.kubedeck.io"><strong>Documentation →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-
-### 🎨 [Headlamp Theme Builder](https://github.com/PixelRobots/headlamp-theme-builder)
-
-Create and preview custom light and dark themes for the Headlamp Kubernetes UI, then export an installable plugin.
-
-[Explore the project →](https://github.com/PixelRobots/headlamp-theme-builder)
-
+  <a href="https://github.com/PixelRobots/azure-aks-tracker"><img src="images/projects/tracker.webp" alt="Azure Container Services Tracker — Docs, releases and retirements" width="400"></a>
+  <p>Keep up with meaningful Microsoft Learn changes, releases and retirements across Azure container services.</p>
+  <p><a href="https://github.com/PixelRobots/azure-aks-tracker"><strong>GitHub →</strong></a> · <a href="https://pixelrobots.co.uk/aks-docs-tracker/"><strong>Live tracker →</strong></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🩺 [AKS Troubleshooting Canvas](https://github.com/PixelRobots/aks-troubleshooting-canvas)
-
-An experimental, evidence-first Kubernetes troubleshooting workspace for Copilot sessions in VS Code.
-
-[Explore the prototype →](https://github.com/PixelRobots/aks-troubleshooting-canvas)
-
+  <a href="https://github.com/PixelRobots/headlamp-theme-builder"><img src="images/projects/headlamp.webp" alt="Headlamp Theme Builder — Design your Kubernetes UI" width="400"></a>
+  <p>Design light and dark themes for Headlamp and export an installable Kubernetes UI plugin.</p>
+  <p><a href="https://github.com/PixelRobots/headlamp-theme-builder"><strong>GitHub →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-
-### 🔧 [KubeBuddy](https://github.com/KubeDeckio/KubeBuddy)
-
-Scan Kubernetes and AKS cluster health, workloads, networking and security without installing anything into the cluster.
-
-[Explore KubeBuddy →](https://kubebuddy.kubedeck.io)
-
+  <a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><img src="images/projects/canvas.webp" alt="AKS Troubleshooting Canvas — Evidence-first investigations" width="400"></a>
+  <p>An experimental Kubernetes troubleshooting workspace for Copilot sessions in VS Code.</p>
+  <p><a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><strong>GitHub →</strong></a></p>
 </td>
 </tr>
 </table>
 
 More hands-on resources: [AKS Bicep examples](https://github.com/PixelRobots/AKS-Bicep) · [Azure scripts](https://github.com/PixelRobots/Azure-Scripts) · [All repositories](https://github.com/PixelRobots?tab=repositories)
-
-## ⚙️ My technical playground
-
-<p>
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-241337?style=for-the-badge&logoColor=FFEA00">
-  <img alt="AKS" src="https://img.shields.io/badge/AKS-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
-  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-241337?style=for-the-badge&logo=git&logoColor=FFEA00">
-  <img alt="Flux" src="https://img.shields.io/badge/Flux-241337?style=for-the-badge&logo=flux&logoColor=FFEA00">
-  <img alt="Open source" src="https://img.shields.io/badge/Open_Source-241337?style=for-the-badge&logo=opensourceinitiative&logoColor=FFEA00">
-</p>
 
 ## 📝 Fresh from the blog
 
@@ -112,6 +87,17 @@ Hands-on demos, AKS tips and cloud-native walkthroughs.
 - **[Global Azure Bootcamp UK & Ireland](https://www.youtube.com/channel/UC6SpVz6lkAbOjAlvMxL8TmA)** — co-organiser in 2020.
 
 I believe technology is better when we learn together. If you have an idea, found a bug, or want to collaborate, feel free to open an issue, start a discussion, or get in touch.
+
+## ⚙️ My technical playground
+
+<p>
+  <img alt="Azure" src="https://img.shields.io/badge/Azure-241337?style=for-the-badge&logoColor=FFEA00">
+  <img alt="AKS" src="https://img.shields.io/badge/AKS-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
+  <img alt="GitOps" src="https://img.shields.io/badge/GitOps-241337?style=for-the-badge&logo=git&logoColor=FFEA00">
+  <img alt="Flux" src="https://img.shields.io/badge/Flux-241337?style=for-the-badge&logo=flux&logoColor=FFEA00">
+  <img alt="Open source" src="https://img.shields.io/badge/Open_Source-241337?style=for-the-badge&logo=opensourceinitiative&logoColor=FFEA00">
+</p>
 
 ## 📊 GitHub activity
 
