@@ -26,7 +26,7 @@ I'm the human behind **Pixel Robots**. I explore Azure and Kubernetes, work thro
   <a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><img src="images/projects/cards/canvas.webp" width="387" alt="AKS Troubleshooting Canvas — An experimental evidence-first Kubernetes troubleshooting workspace for Copilot sessions in VS Code."></a>
 </p>
 
-<p align="center"><a href="https://kubebuddy.kubedeck.io"><strong>KubeBuddy documentation</strong></a> · <a href="https://pixelrobots.co.uk/aks-docs-tracker/"><strong>Live Azure Container Services Tracker</strong></a></p>
+<p align="center"><a href="https://kubebuddy.io/"><strong>KubeBuddy docs</strong></a> · <a href="https://pixelrobots.co.uk/aks-docs-tracker/"><strong>Live tracker</strong></a> · <a href="https://pixelrobots.github.io/headlamp-theme-builder/"><strong>Try Headlamp Theme Builder</strong></a></p>
 
 <p align="center"><a href="https://github.com/KubeDeckio">KubeDeck tools</a> · <a href="https://github.com/PixelRobots/AKS-Bicep">AKS Bicep examples</a> · <a href="https://github.com/PixelRobots/Azure-Scripts">Azure scripts</a> · <a href="https://github.com/PixelRobots?tab=repositories">All repositories →</a></p>
 
