@@ -7,6 +7,8 @@ on:
     branches: [master]
     paths:
       - '.github/workflows/youtube-cards.yml'
+      - 'scripts/render-youtube-cards.mjs'
+      - 'scripts/render-youtube-cards.test.mjs'
 
 # Both profile workflows write README.md. Don't run them in parallel.
 concurrency:
@@ -20,7 +22,9 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: DenverCoder1/github-readme-youtube-cards@main
+      - name: Generate YouTube cards
+        id: cards
+        uses: DenverCoder1/github-readme-youtube-cards@main
         with:
           channel_id: UCs6gF5L-7iaoHlTDYpAlgsQ
           comment_tag_name: YOUTUBE-CARDS
@@ -31,3 +35,22 @@ jobs:
           title_color: "#FFEA00"
           stats_color: "#E4DDEE"
           max_title_lines: 2
+          output_only: true
+          output_type: html
+      - name: Test and align video cards
+        env:
+          YOUTUBE_CARDS_HTML: ${{ steps.cards.outputs.markdown }}
+        run: |
+          node --test scripts/render-youtube-cards.test.mjs
+          node scripts/render-youtube-cards.mjs README.md
+      - name: Commit updated video cards
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "YouTube cards are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Updated README with the latest YouTube cards"
+          git push
