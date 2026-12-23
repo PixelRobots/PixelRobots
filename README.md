@@ -12,18 +12,12 @@
   <a href="https://www.linkedin.com/in/richard-hooper-pixelrobots/"><img src="images/linkedin-badge.svg" alt="LinkedIn"></a>
   <a href="https://www.youtube.com/c/pixelrobots"><img src="https://img.shields.io/badge/YouTube-241337?style=for-the-badge&logo=youtube&logoColor=FFEA00" alt="YouTube"></a>
   <a href="https://twitter.com/pixel_robots"><img src="https://img.shields.io/badge/X-241337?style=for-the-badge&logo=x&logoColor=FFEA00" alt="X"></a>
-  <a href="https://github.com/PixelRobots?tab=repositories"><img src="https://img.shields.io/badge/GitHub-241337?style=for-the-badge&logo=github&logoColor=FFEA00" alt="GitHub"></a>
+  <a href="https://bsky.app/profile/pixelrobots.co.uk"><img src="https://img.shields.io/badge/Bluesky-241337?style=for-the-badge&logo=bluesky&logoColor=FFEA00" alt="Bluesky"></a>
 </p>
 
-I'm the human behind **Pixel Robots**. I like getting hands-on with Azure, Kubernetes and cloud-native technology, working things out and sharing what I learn along the way.
-
-Whether it's a new AKS feature, a tricky troubleshooting problem, or a tool that makes life a little easier, I enjoy turning real-world experience into practical guides and useful open-source projects.
-
-**Always learning. Always sharing.**
+I'm the human behind **Pixel Robots**. I explore Azure and Kubernetes, work through real-world AKS challenges, and build cloud-native tools. I share what I learn through practical guides, open source and community work.
 
 ## 🚀 Featured projects
-
-Tools and resources I've been building for the cloud-native community.
 
 <p align="center">
   <a href="https://github.com/KubeDeckio/KubeBuddy"><img src="images/projects/cards/kubebuddy.webp" width="387" alt="KubeBuddy — Kubernetes and AKS health checks. Inspect cluster health, workloads, networking and security without an in-cluster installation."></a>
@@ -32,9 +26,9 @@ Tools and resources I've been building for the cloud-native community.
   <a href="https://github.com/PixelRobots/aks-troubleshooting-canvas"><img src="images/projects/cards/canvas.webp" width="387" alt="AKS Troubleshooting Canvas — An experimental evidence-first Kubernetes troubleshooting workspace for Copilot sessions in VS Code."></a>
 </p>
 
-[KubeBuddy documentation](https://kubebuddy.kubedeck.io) · [Live Azure Container Services Tracker](https://pixelrobots.co.uk/aks-docs-tracker/)
+<p align="center"><a href="https://kubebuddy.kubedeck.io"><strong>KubeBuddy documentation</strong></a> · <a href="https://pixelrobots.co.uk/aks-docs-tracker/"><strong>Live Azure Container Services Tracker</strong></a></p>
 
-More hands-on resources: [AKS Bicep examples](https://github.com/PixelRobots/AKS-Bicep) · [Azure scripts](https://github.com/PixelRobots/Azure-Scripts) · [All repositories](https://github.com/PixelRobots?tab=repositories)
+<p align="center"><a href="https://github.com/KubeDeckio">KubeDeck tools</a> · <a href="https://github.com/PixelRobots/AKS-Bicep">AKS Bicep examples</a> · <a href="https://github.com/PixelRobots/Azure-Scripts">Azure scripts</a> · <a href="https://github.com/PixelRobots?tab=repositories">All repositories →</a></p>
 
 ## 📝 Fresh from the blog
 
@@ -51,19 +45,21 @@ Practical walkthroughs, AKS discoveries and lessons learned from working with Az
 </p>
 <!-- BLOG-POST-LIST:END -->
 
-[Read more at pixelrobots.co.uk →](https://pixelrobots.co.uk)
+<p align="center"><a href="https://pixelrobots.co.uk"><strong>Read more at pixelrobots.co.uk →</strong></a></p>
 
 ## 🎬 Pixel Robots on YouTube
 
 Hands-on demos, AKS tips and cloud-native walkthroughs.
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![KubeBuddy: Instant Kubernetes Cluster Health Checks with Zero Setup](https://ytcards.demolab.com/?id=4chdrZOqUuo&title=KubeBuddy%3A+Instant+Kubernetes+Cluster+Health+Checks+with+Zero+Setup&lang=en&timestamp=1745347246&background_color=%23241337&title_color=%23FFEA00&stats_color=%23E4DDEE&max_title_lines=2&width=250&border_radius=8 "KubeBuddy: Instant Kubernetes Cluster Health Checks with Zero Setup")](https://www.youtube.com/shorts/4chdrZOqUuo)
-[![🔥 AKS Tips & Tricks: Connect to Nodes with Cloud Shell & kubectl debug! 🚀](https://ytcards.demolab.com/?id=sC7X3mvY5SI&title=%F0%9F%94%A5+AKS+Tips+%26+Tricks%3A+Connect+to+Nodes+with+Cloud+Shell+%26+kubectl+debug%21+%F0%9F%9A%80&lang=en&timestamp=1740491250&background_color=%23241337&title_color=%23FFEA00&stats_color=%23E4DDEE&max_title_lines=2&width=250&border_radius=8 "🔥 AKS Tips & Tricks: Connect to Nodes with Cloud Shell & kubectl debug! 🚀")](https://www.youtube.com/watch?v=sC7X3mvY5SI)
-[![🚨📢New AKS Release📢🚨 2023-04-02 & 2023-03-26](https://ytcards.demolab.com/?id=JZ7A1eZcXLM&title=%F0%9F%9A%A8%F0%9F%93%A2New+AKS+Release%F0%9F%93%A2%F0%9F%9A%A8+2023-04-02+%26+2023-03-26&lang=en&timestamp=1681319768&background_color=%23241337&title_color=%23FFEA00&stats_color=%23E4DDEE&max_title_lines=2&width=250&border_radius=8 "🚨📢New AKS Release📢🚨 2023-04-02 & 2023-03-26")](https://www.youtube.com/shorts/JZ7A1eZcXLM)
+<p align="center">
+  <a href="https://www.youtube.com/shorts/4chdrZOqUuo"><img width="250" src="https://ytcards.demolab.com/?id=4chdrZOqUuo&amp;title=KubeBuddy%3A+Instant+Kubernetes+Cluster+Health+Checks+with+Zero+Setup&amp;lang=en&amp;timestamp=1745347246&amp;background_color=%23241337&amp;title_color=%23FFEA00&amp;stats_color=%23E4DDEE&amp;max_title_lines=2&amp;width=250&amp;border_radius=8" alt="KubeBuddy: Instant Kubernetes Cluster Health Checks with Zero Setup" title="KubeBuddy: Instant Kubernetes Cluster Health Checks with Zero Setup"></a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/watch?v=sC7X3mvY5SI"><img width="250" src="https://ytcards.demolab.com/?id=sC7X3mvY5SI&amp;title=%F0%9F%94%A5+AKS+Tips+%26+Tricks%3A+Connect+to+Nodes+with+Cloud+Shell+%26+kubectl+debug%21+%F0%9F%9A%80&amp;lang=en&amp;timestamp=1740491250&amp;background_color=%23241337&amp;title_color=%23FFEA00&amp;stats_color=%23E4DDEE&amp;max_title_lines=2&amp;width=250&amp;border_radius=8" alt="🔥 AKS Tips &amp; Tricks: Connect to Nodes with Cloud Shell &amp; kubectl debug! 🚀" title="🔥 AKS Tips &amp; Tricks: Connect to Nodes with Cloud Shell &amp; kubectl debug! 🚀"></a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/shorts/JZ7A1eZcXLM"><img width="250" src="https://ytcards.demolab.com/?id=JZ7A1eZcXLM&amp;title=%F0%9F%9A%A8%F0%9F%93%A2New+AKS+Release%F0%9F%93%A2%F0%9F%9A%A8+2023-04-02+%26+2023-03-26&amp;lang=en&amp;timestamp=1681319768&amp;background_color=%23241337&amp;title_color=%23FFEA00&amp;stats_color=%23E4DDEE&amp;max_title_lines=2&amp;width=250&amp;border_radius=8" alt="🚨📢New AKS Release📢🚨 2023-04-02 &amp; 2023-03-26" title="🚨📢New AKS Release📢🚨 2023-04-02 &amp; 2023-03-26"></a>
+</p>
 <!-- END YOUTUBE-CARDS -->
 
-[Watch more on YouTube →](https://www.youtube.com/c/pixelrobots?sub_confirmation=1)
+<p align="center"><a href="https://www.youtube.com/c/pixelrobots?sub_confirmation=1"><strong>Watch more on YouTube →</strong></a></p>
 
 ## 🌍 Community
 
@@ -72,24 +68,17 @@ Hands-on demos, AKS tips and cloud-native walkthroughs.
 - **[CloudFamily.info](https://cloudfamily.info/)** — co-creator.
 - **[Global Azure Bootcamp UK & Ireland](https://www.youtube.com/channel/UC6SpVz6lkAbOjAlvMxL8TmA)** — co-organiser in 2020.
 
-I believe technology is better when we learn together. If you have an idea, found a bug, or want to collaborate, feel free to open an issue, start a discussion, or get in touch.
+Have an idea, found a bug, or want to collaborate? Open an issue on a project or get in touch.
 
-## ⚙️ My technical playground
+<p align="center"><strong>My technical playground</strong></p>
 
-<p>
+<p align="center">
   <img alt="Azure" src="images/azure-badge.svg">
   <img alt="AKS" src="https://img.shields.io/badge/AKS-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
   <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-241337?style=for-the-badge&logo=kubernetes&logoColor=FFEA00">
   <img alt="GitOps" src="https://img.shields.io/badge/GitOps-241337?style=for-the-badge&logo=git&logoColor=FFEA00">
   <img alt="Flux" src="https://img.shields.io/badge/Flux-241337?style=for-the-badge&logo=flux&logoColor=FFEA00">
   <img alt="Open source" src="https://img.shields.io/badge/Open_Source-241337?style=for-the-badge&logo=opensourceinitiative&logoColor=FFEA00">
-</p>
-
-## 📊 GitHub activity
-
-<p align="center">
-  <a href="https://github.com/PixelRobots?tab=repositories&sort=stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/PixelRobots?color=241337&labelColor=181020&logo=github&logoColor=FFEA00&style=for-the-badge"></a>
-  <a href="https://github.com/PixelRobots?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/PixelRobots?color=241337&labelColor=181020&logo=github&logoColor=FFEA00&style=for-the-badge"></a>
 </p>
 
 ---
