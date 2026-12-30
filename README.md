@@ -36,12 +36,12 @@ Practical walkthroughs, AKS discoveries and lessons learned from working with Az
 
 <!-- BLOG-POST-LIST:START -->
 <p align="center">
-  <a href="https://pixelrobots.co.uk/2026/12/aks-managed-default-domain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-managed-default-domain"><img src="images/blog/post-1.webp" width="262" alt="Free HTTPS for Your AKS Apps with the Managed Default Domain Preview — Dec 18, 2026 · 6 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/remove-aks-gateway-server-header/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=remove-aks-gateway-server-header"><img src="images/blog/post-2.webp" width="262" alt="Remove the Server Header from an AKS Gateway API Gateway — Dec 8, 2026 · 7 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/aks-node-auto-repair-actions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-node-auto-repair-actions"><img src="images/blog/post-3.webp" width="262" alt="Configure AKS Node Auto-Repair Actions in Preview — Dec 3, 2026 · 5 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/12/private-link-for-aks-extensions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=private-link-for-aks-extensions"><img src="images/blog/post-4.webp" width="262" alt="Testing Private Link for AKS Extensions with Flux — Dec 1, 2026 · 9 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/11/azure-firewall-for-containers-aks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=azure-firewall-for-containers-aks"><img src="images/blog/post-5.webp" width="262" alt="Azure Firewall for Containers Preview on AKS — Nov 23, 2026 · 10 min read"></a>
-  <a href="https://pixelrobots.co.uk/2026/11/kubecon-na-2026-aks-preday/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kubecon-na-2026-aks-preday"><img src="images/blog/post-6.webp" width="262" alt="Azure Day with Kubernetes at KubeCon NA 2026: My AKS Highlights — Nov 11, 2026 · 11 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/aks-platform-initiated-upgrades/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-platform-initiated-upgrades"><img src="images/blog/post-1.webp" width="262" alt="Preparing for AKS Platform-Initiated Upgrades — Dec 29, 2026 · 5 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/aks-managed-default-domain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-managed-default-domain"><img src="images/blog/post-2.webp" width="262" alt="Free HTTPS for Your AKS Apps with the Managed Default Domain Preview — Dec 18, 2026 · 6 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/remove-aks-gateway-server-header/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=remove-aks-gateway-server-header"><img src="images/blog/post-3.webp" width="262" alt="Remove the Server Header from an AKS Gateway API Gateway — Dec 8, 2026 · 7 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/aks-node-auto-repair-actions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aks-node-auto-repair-actions"><img src="images/blog/post-4.webp" width="262" alt="Configure AKS Node Auto-Repair Actions in Preview — Dec 3, 2026 · 5 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/12/private-link-for-aks-extensions/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=private-link-for-aks-extensions"><img src="images/blog/post-5.webp" width="262" alt="Testing Private Link for AKS Extensions with Flux — Dec 1, 2026 · 9 min read"></a>
+  <a href="https://pixelrobots.co.uk/2026/11/azure-firewall-for-containers-aks/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=azure-firewall-for-containers-aks"><img src="images/blog/post-6.webp" width="262" alt="Azure Firewall for Containers Preview on AKS — Nov 23, 2026 · 10 min read"></a>
 </p>
 <!-- BLOG-POST-LIST:END -->
 
